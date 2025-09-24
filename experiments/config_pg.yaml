@@ -1,0 +1,36 @@
+defaults:
+  - agent: MAXINFO_ppo
+  - env: pregrasp
+  - override hydra/launcher: h1
+  - _self_
+
+hydra:
+  sweep:
+    # dir: ${env:HOME}/checkpoints/${exp_name}/${now:%Y-%m-%d}/${now:%H-%M-%S}
+    dir: /checkpoint/${env:USER}/mimic/${exp_name}/${now:%Y-%m-%d}/${now:%H-%M-%S}
+    subdir: ${wandb.sweep_name_prefix}-${hydra.job.num}
+  # run:
+    # dir: .
+
+# exp_name: NEWCurriculumTrainer_pg_act0.02_newObjTraj_actMag01
+exp_name: HB3distTrainer_pg_act_noNorm
+id: ${hydra.job.id}
+resume_model: null
+total_timesteps: 50_000_000
+n_envs: 32
+n_eval_envs: 5
+eval_freq: 250_000
+vid_freq: null
+save_freq: 250_000
+restore_checkpoint_freq: 500_000
+seed: 0
+
+checkpoints:
+  save_freq: 1_000_000
+  save_path: './models/'
+  name_prefix: 'rl_model'
+
+wandb:
+  project: myodm_arm
+  group: ${exp_name}
+  sweep_name_prefix: run

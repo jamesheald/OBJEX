@@ -1,0 +1,35 @@
+defaults:
+  - agent: ppo
+  - env: pregrasp_set
+  - override hydra/launcher: h1
+  - _self_
+
+hydra:
+  sweep:
+    # dir: ${env:HOME}/checkpoints/${exp_name}/${now:%Y-%m-%d}/${now:%H-%M-%S}
+    dir: /checkpoint/${env:USER}/mimic/${exp_name}/${now:%Y-%m-%d}/${now:%H-%M-%S}
+    subdir: ${wandb.sweep_name_prefix}-${hydra.job.num}
+
+# exp_name: NEWCurriculumTrainer_pg_act0.02_newObjTraj_actMag01
+exp_name: TEST_PG_Set4_actMag01 #_ws
+id: ${hydra.job.id}
+resume_model: null
+total_timesteps: 1500000000
+n_envs: 42 # 28 # 40 #32
+n_eval_envs: 5
+eval_freq: 1000000
+vid_freq: null
+save_freq: 10000000
+restore_checkpoint_freq: 500000
+seed: 0
+
+checkpoints:
+  save_freq: 4000000
+  save_path: './models/'
+  name_prefix: 'rl_model'
+
+wandb:
+  project: mimic_prop
+  group: ${exp_name}
+  sweep_name_prefix: run_pgpr
+

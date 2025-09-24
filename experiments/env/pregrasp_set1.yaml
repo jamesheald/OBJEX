@@ -1,0 +1,60 @@
+name: ['airplane-pass1',
+ 'alarmclock-lift',
+ 'duck-inspect1',
+ 'duck-lift',
+ 'elephant-pass1',
+ 'eyeglasses-pass1',
+ 'flashlight-lift',
+ 'fryingpan-cook2',
+ 'hammer-use1',
+ 'headphones-pass1',
+ 'mouse-lift',
+ 'spheremedium-lift',
+ 'stamp-stamp1',
+ 'stapler-lift',
+ 'toothbrush-lift',
+ 'toothpaste-lift',
+ 'train-play1',
+ 'watch-lift',
+ 'waterbottle-lift',
+ 'banana-pass1',
+ 'hand-inspect1',
+ 'stanfordbunny-inspect1',
+ 'toruslarge-inspect1',
+ 'airplane-fly1',
+ 'cup-drink1',
+ 'scissors-use1',
+ 'cup-pour1',
+ 'mug-drink3',
+ 'flashlight-on2',
+ 'wineglass-toast1',
+ 'waterbottle-shake1',
+ 'alarmclock-see1',
+ 'piggybank-use1',
+ 'wineglass-drink2',
+ 'binoculars-pass1',
+ 'wineglass-drink1',
+ 'flute-pass1',
+ 'lightbulb-pass1',
+ 'mouse-use1',
+ 'knife-chop1']
+task_kwargs:                                        # task keywords
+  append_time: True                                 # append time phase variables to state
+  task_type: 'pregrasp'
+  reward_kwargs:                                    # parameters for object mimic reward
+    obj_err_scale: 50
+    object_reward_scale: 10.0
+    lift_bonus_thresh: 0.02
+    lift_bonus_mag: 2.5
+    obj_com_term: 0.25
+    n_envs: ${n_envs}
+    obj_reward_ramp: 0
+    obj_reward_start: 0
+env_kwargs: {}                                      # environment keyworks
+info_keywords: ['obj_err', 'obj_success',
+                'step_obj_err', 'time_frac',
+                'obj_err_scale','scaleActNorm']
+state_keyword: state
+n_envs: ${n_envs}
+vid_freq: ${vid_freq}
+vid_length: 100

@@ -1,0 +1,10 @@
+<mujoco model="test">
+
+    <!-- <compiler meshdir='./'/> -->
+    <!-- <include file="myoHand_v0.1.6_base.xml"/> -->
+
+    <compiler meshdir='../../'/>
+    <include file="../../environments/table.xml"/>
+
+
+</mujoco>

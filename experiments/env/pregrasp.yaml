@@ -1,0 +1,39 @@
+# name: hammer-use1                                   # environment name formatted as 'domain-task'
+name: cup-drink1                                   # environment name formatted as 'domain-task'
+# name: wineglass-drink2                                   # environment name formatted as 'domain-task'
+# name: waterbottle-shake1                                   # environment name formatted as 'domain-task'
+# name: train-play1                                   # environment name formatted as 'domain-task'
+# name: airplane-fly1                                   # environment name formatted as 'domain-task'
+# name: alarmclock-see1                                   # environment name formatted as 'domain-task'
+# name: banana-pass1                                   # environment name formatted as 'domain-task'
+# name: mug-drink3                                   # environment name formatted as 'domain-task'
+# name: cup-pour1                                   # environment name formatted as 'domain-task'
+# name: airplane-pass1                                   # environment name formatted as 'domain-task'
+# name: stamp-stamp1                                   # environment name formatted as 'domain-task'
+# name: wineglass-toast1                                   # environment name formatted as 'domain-task'
+# name: scissors-use1                                   # environment name formatted as 'domain-task'
+task_kwargs:
+  env_name: ${..name}                                        # task keywords
+  controlled_variable: ObjCvel                             # environment name
+  random_qpos: True
+  random_qvel: True
+  random_act: True
+  reward_kwargs:                                    # parameters for object mimic reward
+    obj_err_scale: 10 # 50
+    obj_rot_err_scale: 0.1
+    act_penalty_coef: 0.0
+    object_reward_scale: 10.0
+    lift_bonus_thresh: 0.02
+    lift_bonus_mag: 0. # 2.5
+    obj_com_term: 0.25
+    hand_obj_dist_coef: 0.
+    conditional_reward: True
+    tip_err_scale: 5.
+    tip_reward_scale: 1.
+
+normalize_observations: True
+iterations: 8 # 100
+ls_iterations: 8 #100
+nconmax: 70
+apply_qfrc: True
+reward_scaling: 1.

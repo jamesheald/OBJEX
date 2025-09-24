@@ -1,0 +1,178 @@
+dexman:
+- headphones_pass1.npz
+- elephant_pass1.npz
+- eyeglasses_pass1.npz
+- flute_pass1.npz
+- banana_pass1.npz
+- hand_inspect1.npz
+- binoculars_pass1.npz
+- stanfordbunny_inspect1.npz
+- toruslarge_inspect1.npz
+- alarmclock_see1.npz
+- fryingpan_cook2.npz
+- airplane_fly1.npz
+- cup_drink1.npz
+- scissors_use1.npz
+- cup_pour1.npz
+- mug_drink3.npz
+- waterbottle_shake1.npz
+- flashlight_on2.npz
+- wineglass_toast1.npz
+- piggybank_use1.npz
+- wineglass_drink2.npz
+- lightbulb_pass1.npz
+- wineglass_drink1.npz
+- mouse_use1.npz
+- knife_chop1.npz
+- airplane_pass1.npz
+- duck_inspect1.npz
+- hammer_use1.npz
+- stamp_stamp1.npz
+- train_play1.npz
+- toothpaste_lift.npz
+- watch_lift.npz
+- toothbrush_lift.npz
+- stapler_lift.npz
+- mouse_lift.npz
+- waterbottle_lift.npz
+- spheremedium_lift.npz
+- alarmclock_lift.npz
+- flashlight_lift.npz
+- duck_lift.npz
+
+# dexman_myo:
+# - headphones_pass1_myo.npz
+# - elephant_pass1_myo.npz
+# - eyeglasses_pass1_myo.npz
+# - flute_pass1_myo.npz
+# - banana_pass1_myo.npz
+# - hand_inspect1_myo.npz
+# - binoculars_pass1_myo.npz
+# - stanfordbunny_inspect1_myo.npz
+# - toruslarge_inspect1_myo.npz
+# - alarmclock_see1_myo.npz
+# - fryingpan_cook2_myo.npz
+# - airplane_fly1_myo.npz
+# - cup_drink1_myo.npz
+# - scissors_use1_myo.npz
+# - cup_pour1_myo.npz
+# - mug_drink3_myo.npz
+# - waterbottle_shake1_myo.npz
+# - flashlight_on2_myo.npz
+# - wineglass_toast1_myo.npz
+# - piggybank_use1_myo.npz
+# - wineglass_drink2_myo.npz
+# - lightbulb_pass1_myo.npz
+# - wineglass_drink1_myo.npz
+# - mouse_use1_myo.npz
+# - knife_chop1_myo.npz
+# - airplane_pass1_myo.npz
+# - duck_inspect1_myo.npz
+# - hammer_use1_myo.npz
+# - stamp_stamp1_myo.npz
+# - train_play1_myo.npz
+# - toothpaste_lift_myo.npz
+# - watch_lift_myo.npz
+# - toothbrush_lift_myo.npz
+# - stapler_lift_myo.npz
+# - mouse_lift_myo.npz
+# - waterbottle_lift_myo.npz
+# - spheremedium_lift_myo.npz
+# - alarmclock_lift_myo.npz
+# - flashlight_lift_myo.npz
+# - duck_lift_myo.npz
+
+dexman_myo:
+- airplane_lift_myo.npz
+- airplane_pass1_myo.npz
+- alarmclock_lift_myo.npz
+- alarmclock_pass1_myo.npz
+- apple_lift_myo.npz
+- apple_pass1_myo.npz
+- bowl_pass1_myo.npz
+- camera_pass1_myo.npz
+- cubelarge_pass1_myo.npz
+- cubemedium_inspect1_myo.npz
+- cubesmall_lift_myo.npz
+- cubesmall_pass1_myo.npz
+- cup_pass1_myo.npz
+- cylindermedium_lift_myo.npz
+- cylindermedium_pass1_myo.npz
+- cylindersmall_inspect1_myo.npz
+- cylindersmall_lift_myo.npz
+- cylindersmall_pass1_myo.npz
+- duck_inspect1_myo.npz
+- duck_lift_myo.npz
+- duck_pass1_myo.npz
+- elephant_lift_myo.npz
+- elephant_pass1_myo.npz
+- eyeglasses_pass1_myo.npz
+- flashlight_lift_myo.npz
+- fryingpan_cook2_myo.npz
+- hammer_pass1_myo.npz
+- hammer_use1_myo.npz
+- hand_pass1_myo.npz
+- headphones_pass1_myo.npz
+- knife_lift_myo.npz
+- mouse_lift_myo.npz
+- mouse_pass1_myo.npz
+- mug_lift_myo.npz
+- mug_pass1_myo.npz
+- phone_lift_myo.npz
+- pyramidlarge_pass1_myo.npz
+- pyramidmedium_pass1_myo.npz
+- pyramidsmall_inspect1_myo.npz
+- spherelarge_pass1_myo.npz
+- spheremedium_inspect1_myo.npz
+- spheremedium_lift_myo.npz
+- spheresmall_inspect1_myo.npz
+- spheresmall_lift_myo.npz
+- spheresmall_pass1_myo.npz
+- stamp_lift_myo.npz
+- stamp_stamp1_myo.npz
+- stanfordbunny_pass1_myo.npz
+- stapler_lift_myo.npz
+- stapler_staple1_myo.npz
+- stapler_staple2_myo.npz
+- toothbrush_lift_myo.npz
+- toothpaste_lift_myo.npz
+- toruslarge_lift_myo.npz
+- torusmedium_lift_myo.npz
+- torusmedium_pass1_myo.npz
+- torussmall_lift_myo.npz
+- torussmall_pass1_myo.npz
+- train_play1_myo.npz
+- watch_lift_myo.npz
+- waterbottle_lift_myo.npz
+- waterbottle_pass1_myo.npz
+- wineglass_lift_myo.npz
+- wineglass_pass1_myo.npz
+- banana_pass1_myo.npz
+- hand_inspect1_myo.npz
+- piggybank_pass1_myo.npz
+- stanfordbunny_inspect1_myo.npz
+- toruslarge_inspect1_myo.npz
+- airplane_fly1_myo.npz
+- cup_drink1_myo.npz
+- flashlight_on1_myo.npz
+- scissors_use1_myo.npz
+- teapot_pour2_myo.npz
+- cup_pour1_myo.npz
+- toothpaste_squeeze1_myo.npz
+- toothbrush_brush1_myo.npz
+- mug_drink3_myo.npz
+- flashlight_on2_myo.npz
+- wineglass_toast1_myo.npz
+- waterbottle_shake1_myo.npz
+- alarmclock_see1_myo.npz
+- piggybank_use1_myo.npz
+- bowl_drink2_myo.npz
+- wineglass_drink2_myo.npz
+- binoculars_pass1_myo.npz
+- flashlight_pass1_myo.npz
+- wineglass_drink1_myo.npz
+- flute_pass1_myo.npz
+- lightbulb_pass1_myo.npz
+- mouse_use1_myo.npz
+- knife_chop1_myo.npz
+- watch_pass1_myo.npz

@@ -1,0 +1,51 @@
+name: OBJEX_PPO 
+
+policy_kwargs:                                              # Policy parameters (initial STD and architecture)
+  net_arch:
+    pi: [256, 128]
+    vf: [256, 128]
+                                                      # algorithm name
+params:
+  gamma: 0.95                                               # discount factor
+  gae_lambda: 0.95                                          # GAE parameter
+  learning_rate: 1e-4                                       # learning rate for optimizer
+  end_learning_rate: null # null
+  ent_coef: 0.001                                           # PPO Entropy coefficient
+  clip_range: 0.2                                           # PPO Clip parameter
+  unroll_length: 10
+  batch_size: 256                                           # Minibatch size for each ADAM step during PPO opt
+  num_minibatches: 8
+  num_updates_per_batch: 5                                               # Number of epochs on collected global batch per iteration
+  warm_start_bias: 0.2
+  distribution_type: diag_plus_low_rank # diag_plus_low_rank latent_normal mixture
+  pi_init: 0.5
+  init_noise_std: 0.2
+  state_dependent_std: False
+  keep_prob: 1.0 # dropout for hidden layer 0 of dynamics model
+  linearization_point: 0.2
+  net_arch_dyn: [256, 128]
+  subspace_basis_method: normalize # GS UVT normalize
+  dim_dependent_latent_std: False
+  postprocessor: identity # identity tanh sigmoid
+  activation: swish # swish tanh
+  noise_std_type: scalar # scalar log
+  dynamics_update: before
+    # diagonal: False
+    # low_rank: False
+  # dynamics_learning_rate: 1e-5
+  # dynamics_n_epochs: 40
+  # fixed_low_rank_std: False
+  # full_mean: lowD # highD, lowD, mixture
+  # mixture_prior_init: null # 0.5
+  state_dependent_mixture_weights: False
+  # bottleneck_actions: False
+  mse_dynamics_loss: True
+  # state_independent_dynamics
+  # use_tanh_bijector: False
+  couple_muscles_only: True
+  learn_linearization: False
+  only_learn_linearization: False
+  # state_independent_linearize
+  net_arch_lin: [256, 128]
+  linearize_dropout: [0., 0.]
+  linearize_learning_rate: 1e-5

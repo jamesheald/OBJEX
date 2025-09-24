@@ -1,0 +1,25 @@
+name: MAXINFO_SAC 
+
+policy_kwargs:                                              # Policy parameters (initial STD and architecture)
+  net_arch:
+    sac: [256, 128]
+    model: [256, 256]
+                                                      # algorithm name
+params:
+  gamma: 0.99                                               # discount factor
+  learning_rate: 3e-4                                       # learning rate for optimizer
+  end_learning_rate: null # null
+  batch_size: 256                                           # Minibatch size for each ADAM step during PPO opt                                           # Number of epochs on collected global batch per iteration
+  tau: 0.005
+  distribution_type: sigmoid_normal # Literal['normal', 'tanh_normal'] = 'tanh_normal', sigmoid_normal
+  init_noise_std: 1.0
+  state_dependent_std: False
+  grad_updates_per_step: 4
+  max_replay_size: 1_048_576
+  min_replay_size: 8192
+  model_seed: 0
+  model_num_heads: 5
+  model_learn_std: False
+  h_dims_conditioner: 256
+  num_bijector_params: 2
+  num_coupling_layers: 4

@@ -1,0 +1,37 @@
+name: hammer-use1                                   # environment name formatted as 'domain-task'
+task_kwargs:                                        # task keywords
+  append_time: True                                 # append time phase variables to state
+  task_type: 'deepmimic'
+  reward_kwargs:                                    # parameters for object mimic reward
+    # obj_err_scale: 4 # 4 Best so far! (0.5)
+    obj_err_scale: 2 #
+    object_reward_scale: 2
+    lift_bonus_thresh: 0.02
+    lift_bonus_mag: 1 # 0.5
+    # obj_com_term: 0.25
+    # n_envs: ${n_envs}
+    # obj_reward_ramp: 0
+    # obj_reward_start: 0
+    qpos_reward_weight: 0.35
+    qvel_reward_weight: 0.05
+    eef_reward_weight: 0.2
+    rpos_reward_weight: 0.3
+    rvel_reward_weight: 0.1
+    qpos_skip: 6
+    qpos_err_scale: 5.0
+    qvel_err_scale: 0.1
+    height_scale: 5.0
+    eef_err_scale: 40.0
+    rpos_err_scale: 20.0
+    rvel_err_scale: 2.0
+    qpos_fail_thresh: 5 #2.5
+    rpos_fail_thresh: 0.3 #0.15
+    rrot_fail_thresh: 0.5236 #0.2618
+env_kwargs: {}                                      # environment keyworks
+info_keywords: ['obj_err', 'obj_success',
+                'step_obj_err', 'time_frac',
+                'obj_err_scale']
+state_keyword: state
+n_envs: ${n_envs}
+vid_freq: ${vid_freq}
+vid_length: 100

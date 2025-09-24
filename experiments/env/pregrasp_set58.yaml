@@ -1,0 +1,23 @@
+#Matching objects in the paper i.e. without  "toruslarge-inspect1"
+name: [ "stamp-stamp1", "banana-pass1", "cup-drink1", "mug-drink3", "alarmclock-see1", "train-play1", "scissors-use1", "wineglass-drink2", "hammer-use1", "wineglass-toast1", "cup-pour1", "waterbottle-shake1", "airplane-fly1", "airplane-pass1", "mouse-lift", "apple-lift", "spheresmall-lift", "torusmedium-lift", "airplane-lift", "elephant-lift", "alarmclock-lift", "spheremedium-lift", "toothpaste-lift", "flashlight-lift", "stapler-staple2", "duck-lift", "wineglass-lift", "watch-lift", "phone-lift", "watch-lift", "stapler-staple1", "cylindermedium-lift", "torussmall-lift", "stamp-lift", "toruslarge-lift", "cup-pass1", "toothpaste-squeeze1", "stapler-lift", "watch-pass1", "cylindersmall-pass1", "flashlight-on2", "toruslarge-inspect1", "stanfordbunny-inspect1", "elephant-pass1", "duck-inspect1", "cylindersmall-inspect1", "flashlight-on1", "spheresmall-pass1", "apple-pass1", "toothbrush-brush1", "bowl-drink2", "spheresmall-inspect1", "mug-lift", "cubesmall-pass1", "bowl-pass1", "teapot-pour2", "torussmall-pass1", "pyramidsmall-inspect1"]
+
+task_kwargs:                                        # task keywords
+  append_time: True                                 # append time phase variables to state
+  task_type: 'pregrasp'
+  reward_kwargs:                                    # parameters for object mimic reward
+    obj_err_scale: 50
+    object_reward_scale: 10.0
+    lift_bonus_thresh: 0.02
+    lift_bonus_mag: 2.5
+    obj_com_term: 0.25
+    n_envs: ${n_envs}
+    obj_reward_ramp: 0
+    obj_reward_start: 0
+env_kwargs: {}                                      # environment keyworks
+info_keywords: ['obj_err', 'obj_success',
+                'step_obj_err', 'time_frac',
+                'obj_err_scale','scaleActNorm']
+state_keyword: state
+n_envs: ${n_envs}
+vid_freq: ${vid_freq}
+vid_length: 100

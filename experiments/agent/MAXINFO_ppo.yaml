@@ -1,0 +1,67 @@
+name: MAXINFO_PPO 
+
+policy_kwargs:                                              # Policy parameters (initial STD and architecture)
+  net_arch:
+    pi: [256, 128]
+    vf: [256, 128]
+    model: [256, 256]
+      
+full_reset: True
+                                                      # algorithm name
+params:
+  gamma: 0.95                                               # discount factor
+  gae_lambda: 0.95                                          # GAE parameter
+  learning_rate: 0.00005                                       # learning rate for optimizer
+  end_learning_rate: null # null
+  ent_coef: 0.001                                           # PPO Entropy coefficient
+  clip_range: 0.2                                           # PPO Clip parameter
+  unroll_length: 10
+  batch_size: 128                                           # Minibatch size for each ADAM step during PPO opt
+  num_minibatches: 8
+  num_updates_per_batch: 5                                               # Number of epochs on collected global batch per iteration
+  warm_start_bias: 0.2
+  activation: swish # swish tanh
+  distribution_type: sigmoid_normal # diag_plus_low_rank latent_normal mixture sigmoid_normal
+  init_noise_std: 0.2
+  state_dependent_std: False
+  noise_std_type: scalar # scalar log
+  model_num_heads: 5
+  model_learn_std: True
+  h_dims_conditioner: 256
+  num_bijector_params: 2
+  num_coupling_layers: 4
+  N_MC: 4
+  state_dependent_precoder: False
+  mc_for_info_gain: False
+  mc_info_gain_samples: 10
+  dropout_rate: null # 0.2
+  num_dropout_samples: 0
+  linearization_point: 0.
+  subspace_basis_method: GS
+  # pi_init: 0.5
+  # keep_prob: 1.0 # dropout for hidden layer 0 of dynamics model
+  # linearization_point: 0.2
+  # net_arch_dyn: [256, 128]
+  # subspace_basis_method: normalize # GS UVT normalize
+  # dim_dependent_latent_std: False
+  # postprocessor: identity # identity tanh sigmoid
+  # dynamics_update: before
+  #   # diagonal: False
+  #   # low_rank: False
+  # # dynamics_learning_rate: 1e-5
+  # # dynamics_n_epochs: 40
+  # # fixed_low_rank_std: False
+  # # full_mean: lowD # highD, lowD, mixture
+  # # mixture_prior_init: null # 0.5
+  # state_dependent_mixture_weights: False
+  # # bottleneck_actions: False
+  # mse_dynamics_loss: True
+  # # state_independent_dynamics
+  # # use_tanh_bijector: False
+  # couple_muscles_only: True
+  # learn_linearization: False
+  # only_learn_linearization: False
+  # # state_independent_linearize
+  # net_arch_lin: [256, 128]
+  # linearize_dropout: [0., 0.]
+  # linearize_learning_rate: 1e-5

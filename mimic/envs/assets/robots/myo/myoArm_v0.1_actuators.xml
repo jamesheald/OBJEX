@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- <?xml version="0.0" encoding="utf-8"?> -->
+<mujoco model="myoHand_v0.1.6_MOBL_parameters_myElbow_TO_BE_CHECKED">
+
+    <default class="muscle">
+      <muscle ctrllimited="true" ctrlrange="0 1" />
+    </default>
+
+  <actuator>
+        <muscle name="TRIlong" force = "769.595" range="0.828323 1.58818" lmin="0.420881" lmax="1.90307" fpmax="1.37875" tendon="TRIlong_tendon" lengthrange="0.253995 0.355816"  class="muscle"></muscle>
+        <muscle name="TRIlat" force = "604.403" range="0.602904 1.02895" lmin="0.335897" lmax="2.90142" fpmax="1.79842" tendon="TRIlat_tendon" lengthrange="0.16661 0.215095"  class="muscle"></muscle>
+        <muscle name="TRImed" force = "604.231" range="0.557454 0.983503" lmin="0.337519" lmax="2.16009" fpmax="1.31972" tendon="TRImed_tendon" lengthrange="0.154238 0.202723"  class="muscle"></muscle>
+        <muscle name="BIClong" force = "607.75" range="0.448656 1.53634" lmin="0.429169" lmax="1.98717" fpmax="1.30324" tendon="BIClong_tendon" lengthrange="0.324209 0.450055"  class="muscle"></muscle>
+        <muscle name="BICshort" force = "423.688" range="0.575015 1.63325" lmin="0.397179" lmax="1.96649" fpmax="1.42184" tendon="BICshort_tendon" lengthrange="0.268259 0.408052"  class="muscle"></muscle>
+        <muscle name="BRA" force = "976.169" range="0.611597 1.09358" lmin="0.357419" lmax="2.99986" fpmax="1.97876"  tendon="BRA_tendon" lengthrange="0.105975 0.147329"  class="muscle"></muscle>
+
+
+        <muscle name="ECRL" force = "337.3" class="muscle" tendon="ECRL_tendon" lengthrange="0.313191 0.341072"/>
+        <muscle name="ECRB" force = "252.2" class="muscle" tendon="ECRB_tendon" lengthrange="0.26997 0.301495"/>
+        <muscle name="ECU"  force = "192.9" class="muscle" tendon="ECU_tendon" lengthrange="0.279041 0.306754"/>
+        <muscle name="FCR"  force = "407.9" class="muscle" tendon="FCR_tendon" lengthrange="0.295866 0.331494"/>
+        <muscle name="FCU"  force = "479.8" class="muscle" tendon="FCU_tendon" lengthrange="0.293357 0.332707"/>
+        <muscle name="PL"   force = "101.0" class="muscle" tendon="PL_tendon" lengthrange="0.311593 0.362396"/>
+        <muscle name="PT"   force = "557.2" class="muscle" tendon="PT_tendon" lengthrange="0.147243 0.170204"/>
+        <muscle name="PQ"   force = "284.7" class="muscle" tendon="PQ_tendon" lengthrange="0.0220792 0.0371669"/>
+        <muscle name="FDS5" force = "75.3" class="muscle" tendon="FDS5_tendon" lengthrange="0.354916 0.423992"/>
+        <muscle name="FDS4" force = "171.2" class="muscle" tendon="FDS4_tendon" lengthrange="0.422088 0.480218"/>
+        <muscle name="FDS3" force = "258.8" class="muscle" tendon="FDS3_tendon" lengthrange="0.328489 0.390589"/>
+        <muscle name="FDS2" force = "162.5" class="muscle" tendon="FDS2_tendon" lengthrange="0.330149 0.392331"/>
+        <muscle name="FDP5" force = "236.8" class="muscle" tendon="FDP5_tendon" lengthrange="0.387224 0.450745"/>
+        <muscle name="FDP4" force = "172.9" class="muscle" tendon="FDP4_tendon" lengthrange="0.348164 0.417976"/>
+        <muscle name="FDP3" force = "212.4" class="muscle" tendon="FDP3_tendon" lengthrange="0.336078 0.398672"/>
+        <muscle name="FDP2" force = "197.3" class="muscle" tendon="FDP2_tendon" lengthrange="0.336953 0.40261"/>
+        <muscle name="EDC5" force = "139.4" class="muscle" tendon="EDC5_tendon" lengthrange="0.381709 0.426592"/>
+        <muscle name="EDC4" force = "109.2" class="muscle" tendon="EDC4_tendon" lengthrange="0.391706 0.456154"/>
+        <muscle name="EDC3" force = "94.4" class="muscle" tendon="EDC3_tendon" lengthrange="0.399791 0.456735"/>
+        <muscle name="EDC2" force = "48.8" class="muscle" tendon="EDC2_tendon" lengthrange="0.395914 0.455475"/>
+        <muscle name="EDM"  force = "72.4" class="muscle" tendon="EDM_tendon" lengthrange="0.37707 0.417549"/>
+        <muscle name="EIP"  force = "47.3" class="muscle" tendon="EIP_tendon" lengthrange="0.245809 0.291046"/>
+        <muscle name="EPL"  force = "88.3" class="muscle" tendon="EPL_tendon" lengthrange="0.253147 0.327478"/>
+        <muscle name="EPB"  force = "46" class="muscle" tendon="EPB_tendon" lengthrange="0.146292 0.199276"/>
+        <muscle name="FPL"  force = "201" class="muscle" tendon="FPL_tendon" lengthrange="0.22287 0.27967"/>
+        <muscle name="APL"  force = "116.7" class="muscle" tendon="APL_tendon" lengthrange="0.204756 0.228384"/>
+        <muscle name="OP"   force = "180" class="muscle" tendon="OP_tendon" lengthrange="0.0314264 0.0518708"/>
+        <muscle name="RI2"    force = "61.2" class="muscle" tendon="RI2_tendon" lengthrange="0.0314087 0.0423628"/>
+        <muscle name="LU_RB2" force = "61.2" class="muscle" tendon="LU_RB2_tendon" lengthrange="0.0898587 0.0998069"/>
+        <muscle name="UI_UB2" force = "61.2" class="muscle" tendon="UI_UB2_tendon" lengthrange="0.0913261 0.105141"/>
+        <muscle name="RI3"    force = "61.2" class="muscle" tendon="RI3_tendon" lengthrange="0.0358365 0.0509725"/>
+        <muscle name="LU_RB3" force = "98" class="muscle" tendon="LU_RB3_tendon" lengthrange="0.0827603 0.0988323"/>
+        <muscle name="UI_UB3" force = "98" class="muscle" tendon="UI_UB3_tendon" lengthrange="0.0853434 0.0997261"/>
+        <muscle name="RI4"    force = "97.0" class="muscle" tendon="RI4_tendon" lengthrange="0.0435566 0.058459"/>
+        <muscle name="LU_RB4" force = "76.9" class="muscle" tendon="LU_RB4_tendon" lengthrange="0.0797904 0.0909592"/>
+        <muscle name="UI_UB4" force = "76.9" class="muscle" tendon="UI_UB4_tendon" lengthrange="0.0819919 0.0969029"/>
+        <muscle name="RI5"    force = "59.9" class="muscle" tendon="RI5_tendon" lengthrange="0.0425128 0.0462661"/>
+        <muscle name="LU_RB5" force = "47.9" class="muscle" tendon="LU_RB5_tendon" lengthrange="0.0970142 0.100417"/>
+        <muscle name="UI_UB5" force = "47.9" class="muscle" tendon="UI_UB5_tendon" lengthrange="0.0910226 0.0976845"/>
+     </actuator>
+
+</mujoco>
